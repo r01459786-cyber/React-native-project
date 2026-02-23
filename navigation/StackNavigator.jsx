@@ -1,0 +1,16 @@
+import { createNativeStackNavigator } from "@react-navigation/native-stack";
+
+import RegisterScreen from "../screens/RegisterScreen";
+import TabNavigator from "./TabNavigator";
+
+
+const Stack = createNativeStackNavigator();
+
+export default function StackNavigator() {
+    return (
+        <Stack.Navigator screenOptions={{ headerShown: false }}>
+            <Stack.Screen name="Register" component={RegisterScreen} />
+            <Stack.Screen name="MainTabs" component={TabNavigator} />
+        </Stack.Navigator>
+    );
+}

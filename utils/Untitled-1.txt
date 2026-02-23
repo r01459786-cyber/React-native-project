@@ -1,0 +1,32 @@
+MyApp/
+│
+├── App.js
+│
+├── screens/
+│   ├── RegisterScreen.js
+│   ├── LoginScreen.js
+│   ├── CameraScreen.js
+│   ├── BarcodeScreen.js
+│   ├── SQLiteScreen.js
+│   ├── FirebaseScreen.js
+│   ├── LocationScreen.js
+│   ├── PdfScreen.js
+│
+├── navigation/
+│   ├── StackNavigator.js
+│   ├── TabNavigator.js
+│
+├── components/
+│   ├── CustomCard.js
+│   ├── CollapsibleCard.js
+│
+├── utils/
+│   ├── storage.js
+│   ├── database.js
+│
+├── assets/
+│   ├── images/
+│   │   └── logo.png
+│
+├── package.json
+└── app.json
